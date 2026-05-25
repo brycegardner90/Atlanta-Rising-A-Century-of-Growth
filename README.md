@@ -1,7 +1,22 @@
-# Project 3 — Atlanta Rising: A Century of Growth
+# Atlanta Rising: A Century of Growth
 
-## Overview
-A multi-tool data analysis project examining Atlanta's economic and demographic growth over 100 years (1920–2020), compared against Southern rival cities and major US metros. The project explores population growth, GDP, housing costs, and cost of living to tell the story of how Atlanta became one of America's most compelling growth cities.
+A data analysis project tracking Atlanta's growth from 1920–2020, benchmarked against 10 US cities. Built with Python, SQLite, and Power BI to examine population, GDP, housing costs, and cost of living across decades — revealing Atlanta's rise as one of America's top economic destinations.
+
+---
+
+## Dashboard Preview
+
+### Page 1 — Atlanta's Century
+![Atlanta's Century](screenshots/Atlanta_Century.png)
+
+### Page 2 — Southern Showdown
+![Southern Showdown](screenshots/Southern_Showdown.png)
+
+### Page 3 — National Context
+![National Context](screenshots/National_Context.png)
+
+### Page 4 — The Intersection
+![The Intersection](screenshots/The_Intersection.png)
 
 ---
 
@@ -19,12 +34,7 @@ A multi-tool data analysis project examining Atlanta's economic and demographic 
 ```
 atlanta_project/
 ├── data/
-│   ├── raw/                        # Individual cleaned CSVs per metric
-│   │   ├── population_by_decade.csv
-│   │   ├── gdp_by_decade.csv
-│   │   ├── housing_by_decade.csv
-│   │   └── coli_by_decade.csv
-│   └── cleaned/                    # Merged master dataset
+│   └── cleaned/                    # Merged master datasets
 │       ├── atlanta_master.csv
 │       └── atlanta_key_events.csv
 ├── scripts/
@@ -35,8 +45,13 @@ atlanta_project/
 │   ├── 05_key_events.py            # Historical events annotation data
 │   └── 06_build_database.py        # Builds SQLite database from CSVs
 ├── sql/
-│   ├── atlanta_db.sqlite           # SQLite database (all 6 tables)
 │   └── atlanta_queries.sql         # 10 analytical SQL queries
+├── screenshots/                    # Dashboard page screenshots
+│   ├── Atlanta_Century.png
+│   ├── Southern_Showdown.png
+│   ├── National_Context.png
+│   └── The_Intersection.png
+├── Atlanta_Analysis.pbix           # Power BI dashboard file
 └── README.md
 ```
 
@@ -65,6 +80,11 @@ atlanta_project/
 
 ## How to Run
 
+### Requirements
+```powershell
+pip install pandas
+```
+
 ### Step 1 — Python Scripts
 Run scripts in order from the `/scripts` directory:
 ```powershell
@@ -77,11 +97,6 @@ python 06_build_database.py
 ```
 > Scripts must run in order. Script 04 depends on outputs from 01–03.
 
-**Requirements:**
-```powershell
-pip install pandas
-```
-
 ### Step 2 — SQL Queries
 1. Open **DB Browser for SQLite**
 2. File → Open Database → select `sql/atlanta_db.sqlite`
@@ -90,10 +105,8 @@ pip install pandas
 
 ### Step 3 — Power BI Dashboard
 1. Open **Power BI Desktop**
-2. Get Data → Text/CSV → load:
-   - `data/cleaned/atlanta_master.csv`
-   - `data/cleaned/atlanta_key_events.csv`
-3. Open the `.pbix` file to view the completed dashboard
+2. Open `Atlanta_Analysis.pbix`
+3. If prompted to refresh data, point to the `data/cleaned/` folder
 
 ---
 
@@ -125,11 +138,12 @@ pip install pandas
 
 ## Key Findings
 - Atlanta's population grew **30x** from 1920 (200k) to 2020 (6.1M)
-- Atlanta ranks **#2** in GDP among Southern rivals, behind only Dallas
+- Atlanta ranks **#2 in GDP** among Southern rivals, behind only Dallas
 - Atlanta's 2020 Cost of Living Index is **101** — nearly identical to the US average, while NYC sits at 187
 - Atlanta's median home value ($245k) is less than **half** of NYC ($530k) and a **third** of LA ($688k)
 - Nashville's housing affordability ratio surged to **9x income** by 2020 — the most dramatic affordability collapse among Southern cities
-- New Orleans is the cautionary tale — flat population growth, lowest GDP, and stagnant economy despite being the oldest major Southern city
+- New Orleans is the cautionary tale — flat population, lowest GDP, and a stagnant economy despite being the oldest major Southern city
+- Atlanta's GDP dipped visibly in 2010 — the 2008 financial crisis impact clearly visible in the data
 
 ---
 
