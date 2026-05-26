@@ -1,4 +1,5 @@
-# Atlanta Rising: A Century of Growth
+# 🏙️ Atlanta Rising: A Century of Growth
+### Project 3 of 5 | Tools: Python · SQLite · Power BI
 
 A data analysis project tracking Atlanta's growth from 1920–2020, benchmarked against 10 US cities. Built with Python, SQLite, and Power BI to examine population, GDP, housing costs, and cost of living across decades — revealing Atlanta's rise as one of America's top economic destinations.
 
@@ -155,3 +156,15 @@ python 06_build_database.py
 Bryce Gardner
 - GitHub: [brycegardner90](https://github.com/brycegardner90)
 - LinkedIn: [Bryce Gardner](https://www.linkedin.com/in/bryce-gardner-16a889183)
+
+---
+
+## Portfolio Navigation
+
+| Project | Topic | Tools |
+|---|---|---|
+| [Project 1 — Video Game Sales Analysis](https://github.com/brycegardner90/video-game-sales-analysis) | Global video game sales trends (1980–2020) | SQL · Power BI |
+| [Project 2 — NFL Penalty Bias Analysis](https://github.com/brycegardner90/nfl-penalty-bias-analysis) | Do certain NFL teams get more blown calls? | Python · SQL · Power BI |
+| **Project 3 — Atlanta Rising** *(you are here)* | Atlanta's century of economic & demographic growth | Python · SQLite · Power BI |
+| Project 4 — Coming Soon | TBD | TBD |
+| Project 5 — Coming Soon | TBD | TBD |
