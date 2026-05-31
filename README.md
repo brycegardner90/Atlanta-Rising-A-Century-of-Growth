@@ -47,7 +47,7 @@ This is where the data layers come together. The combo chart shows population an
 
 ## Project Structure
 ```
-atlanta_project/
+Atlanta-Rising-A-Century-of-Growth/
 ├── data/
 │   └── cleaned/                    
 │       ├── atlanta_master.csv
@@ -164,7 +164,7 @@ Bryce Gardner
 | Project | Topic | Tools |
 |---|---|---|
 | [Project 1 — Video Game Sales Analysis](https://github.com/brycegardner90/video-game-sales-analysis) | Global video game sales trends (1980–2020) | SQL · Power BI |
-| [Project 2 — NFL Penalty Bias Analysis](https://github.com/brycegardner90/nfl-penalty-bias-analysis) | Do certain NFL teams get more blown calls? | Python · SQL · Power BI |
+| [Project 2 — NFL Penalty Bias Analysis](https://github.com/brycegardner90/nfl-penalty-analysis) | Do certain NFL teams get more blown calls? | Python · SQL · Power BI |
 | **Project 3 — Atlanta Rising** *(you are here)* | Atlanta's century of economic & demographic growth | Python · SQLite · Power BI |
-| Project 4 — Coming Soon | TBD | TBD |
-| Project 5 — Coming Soon | TBD | TBD |
+| [Project 4 — Restaurant Industry Analysis](https://github.com/brycegardner90/restaurant-industry-analysis) | U.S. restaurant industry financial analysis 2000–2024 | Google Sheets · SQLite · Tableau |
+| [Project 5 — The Forsyth Boom](https://github.com/brycegardner90/Forsyth-Boom) | Forsyth County small business & growth analysis | Python · SQLite · Tableau |
